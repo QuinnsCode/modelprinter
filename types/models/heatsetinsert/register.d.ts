@@ -1,0 +1,56 @@
+import { type ModelRegistry } from "../../model-registry";
+export declare const model: import("../..").ModelRegistration<"heatsetinsert", import("zod").ZodPipe<import("zod").ZodObject<{
+    metricSize: import("zod").ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+    }>;
+    outerDiameter: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    length: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    knurlDepth: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    knurlPitch: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    knurlTeeth: import("zod").ZodNumber;
+    diamondKnurl: import("zod").ZodDefault<import("zod").ZodLiteral<true>>;
+    leftHand: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    showThreads: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    diameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    threadPitch: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    threadMinorDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    threadPitchDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    rootOuterDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    fn: import("zod").ZodLiteral<"heatsetinsert">;
+}, import("zod/v4/core").$strict>, import("zod").ZodTransform<{
+    diameter: number;
+    threadPitch: 1 | 0.5 | 0.7 | 0.8;
+    threadMinorDiameter: number;
+    threadPitchDiameter: number;
+    rootOuterDiameter: number;
+    metricSize: "M3" | "M4" | "M5" | "M6";
+    outerDiameter: number;
+    length: number;
+    knurlDepth: number;
+    knurlPitch: number;
+    knurlTeeth: number;
+    diamondKnurl: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    fn: "heatsetinsert";
+}, {
+    metricSize: "M3" | "M4" | "M5" | "M6";
+    outerDiameter: number;
+    length: number;
+    knurlDepth: number;
+    knurlPitch: number;
+    knurlTeeth: number;
+    diamondKnurl: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    fn: "heatsetinsert";
+    diameter?: number | undefined;
+    threadPitch?: number | undefined;
+    threadMinorDiameter?: number | undefined;
+    threadPitchDiameter?: number | undefined;
+    rootOuterDiameter?: number | undefined;
+}>>>;
+export declare function register(registry: ModelRegistry): void;

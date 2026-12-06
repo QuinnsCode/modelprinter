@@ -1,0 +1,51 @@
+import { type ModelRegistry } from "../../model-registry";
+export declare const model: import("../..").ModelRegistration<"ballbearing", import("zod").ZodPipe<import("zod").ZodObject<{
+    innerDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    outerDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    width: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    code: import("zod").ZodOptional<import("zod").ZodEnum<{
+        608: "608";
+        625: "625";
+        624: "624";
+        6000: "6000";
+        6001: "6001";
+        6002: "6002";
+    }>>;
+    bothSidesOpen: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    bothSidesShielded: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    bothSidesSealed: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    topSideOpen: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    topSideShielded: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    topSideSealed: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    bottomSideOpen: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    bottomSideShielded: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    bottomSideSealed: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    fn: import("zod").ZodLiteral<"ballbearing">;
+}, import("zod/v4/core").$strict>, import("zod").ZodTransform<{
+    innerDiameter: number;
+    outerDiameter: number;
+    width: number;
+    topSideOpen: boolean;
+    topSideShielded: boolean;
+    topSideSealed: boolean;
+    bottomSideOpen: boolean;
+    bottomSideShielded: boolean;
+    bottomSideSealed: boolean;
+    fn: "ballbearing";
+}, {
+    fn: "ballbearing";
+    innerDiameter?: number | undefined;
+    outerDiameter?: number | undefined;
+    width?: number | undefined;
+    code?: "608" | "625" | "624" | "6000" | "6001" | "6002" | undefined;
+    bothSidesOpen?: boolean | undefined;
+    bothSidesShielded?: boolean | undefined;
+    bothSidesSealed?: boolean | undefined;
+    topSideOpen?: boolean | undefined;
+    topSideShielded?: boolean | undefined;
+    topSideSealed?: boolean | undefined;
+    bottomSideOpen?: boolean | undefined;
+    bottomSideShielded?: boolean | undefined;
+    bottomSideSealed?: boolean | undefined;
+}>>>;
+export declare function register(registry: ModelRegistry): void;

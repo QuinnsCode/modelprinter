@@ -1,0 +1,60 @@
+import { type ModelRegistry } from "../../model-registry";
+export declare const model: import("../..").ModelRegistration<"malefemalestandoff", import("zod").ZodPipe<import("zod").ZodObject<{
+    metricSize: import("zod").ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    acrossFlats: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    length: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    studLength: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    femaleDepth: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    hex: import("zod").ZodDefault<import("zod").ZodLiteral<true>>;
+    threadPitch: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    leftHand: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    showThreads: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    bodyChamfer: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    studChamfer: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    mouthChamfer: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    fn: import("zod").ZodLiteral<"malefemalestandoff">;
+}, import("zod/v4/core").$strict>, import("zod").ZodTransform<{
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    fn: "malefemalestandoff";
+    threadPitch?: number | undefined;
+    bodyChamfer?: number | undefined;
+    studChamfer?: number | undefined;
+    mouthChamfer?: number | undefined;
+} & {
+    threadPitch: number;
+    bodyChamfer: number;
+    studChamfer: number;
+    mouthChamfer: number;
+}, {
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    fn: "malefemalestandoff";
+    threadPitch?: number | undefined;
+    bodyChamfer?: number | undefined;
+    studChamfer?: number | undefined;
+    mouthChamfer?: number | undefined;
+}>>>;
+export declare function register(registry: ModelRegistry): void;

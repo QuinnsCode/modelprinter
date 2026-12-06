@@ -1,0 +1,168 @@
+import { z } from "zod";
+/** Selected ISO metric coarse pitches in mm, without fit/tolerance claims. */
+export declare const maleFemaleStandoffCoarsePitches: {
+    readonly M2: 0.4;
+    readonly "M2.5": 0.45;
+    readonly M3: 0.5;
+    readonly M4: 0.7;
+    readonly M5: 0.8;
+    readonly M6: 1;
+    readonly M8: 1.25;
+    readonly M10: 1.5;
+    readonly M12: 1.75;
+};
+export declare const maleFemaleStandoffMetricSizeSchema: z.ZodEnum<{
+    M3: "M3";
+    M4: "M4";
+    M5: "M5";
+    M6: "M6";
+    M2: "M2";
+    "M2.5": "M2.5";
+    M8: "M8";
+    M10: "M10";
+    M12: "M12";
+}>;
+export declare const maleFemaleStandoffModelPropsSchema: z.ZodPipe<z.ZodObject<{
+    metricSize: z.ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    acrossFlats: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    length: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    studLength: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    femaleDepth: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    hex: z.ZodDefault<z.ZodLiteral<true>>;
+    threadPitch: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    leftHand: z.ZodDefault<z.ZodBoolean>;
+    showThreads: z.ZodDefault<z.ZodBoolean>;
+    bodyChamfer: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    studChamfer: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    mouthChamfer: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+}, z.core.$strict>, z.ZodTransform<{
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    threadPitch?: number | undefined;
+    bodyChamfer?: number | undefined;
+    studChamfer?: number | undefined;
+    mouthChamfer?: number | undefined;
+} & {
+    threadPitch: number;
+    bodyChamfer: number;
+    studChamfer: number;
+    mouthChamfer: number;
+}, {
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    threadPitch?: number | undefined;
+    bodyChamfer?: number | undefined;
+    studChamfer?: number | undefined;
+    mouthChamfer?: number | undefined;
+}>>;
+export declare const maleFemaleStandoffModelDefinitionSchema: z.ZodPipe<z.ZodObject<{
+    metricSize: z.ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    acrossFlats: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    length: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    studLength: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    femaleDepth: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    hex: z.ZodDefault<z.ZodLiteral<true>>;
+    threadPitch: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    leftHand: z.ZodDefault<z.ZodBoolean>;
+    showThreads: z.ZodDefault<z.ZodBoolean>;
+    bodyChamfer: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    studChamfer: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    mouthChamfer: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    fn: z.ZodLiteral<"malefemalestandoff">;
+}, z.core.$strict>, z.ZodTransform<{
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    fn: "malefemalestandoff";
+    threadPitch?: number | undefined;
+    bodyChamfer?: number | undefined;
+    studChamfer?: number | undefined;
+    mouthChamfer?: number | undefined;
+} & {
+    threadPitch: number;
+    bodyChamfer: number;
+    studChamfer: number;
+    mouthChamfer: number;
+}, {
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    fn: "malefemalestandoff";
+    threadPitch?: number | undefined;
+    bodyChamfer?: number | undefined;
+    studChamfer?: number | undefined;
+    mouthChamfer?: number | undefined;
+}>>;
+export type MaleFemaleStandoffModelPropsInput = z.input<typeof maleFemaleStandoffModelPropsSchema>;
+export type MaleFemaleStandoffModelProps = z.output<typeof maleFemaleStandoffModelPropsSchema>;
+export type MaleFemaleStandoffModelDefinition = z.output<typeof maleFemaleStandoffModelDefinitionSchema>;
+/** Generic visual dimensions in mm; the blind bore has a flat floor. */
+export declare function getMaleFemaleStandoffDimensions(input: MaleFemaleStandoffModelPropsInput): {
+    diameter: number;
+    acrossCorners: number;
+    externalMinorDiameter: number;
+    boreMinorDiameter: number;
+    mouthDiameter: number;
+    boreChamferDepth: number;
+    studTipDiameter: number;
+    studChamferDepth: number;
+    bearingZ: number;
+    topZ: number;
+    studTipZ: number;
+    boreFloorZ: number;
+    totalLength: number;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    acrossFlats: number;
+    length: number;
+    studLength: number;
+    femaleDepth: number;
+    hex: true;
+    leftHand: boolean;
+    showThreads: boolean;
+    threadPitch: number;
+    bodyChamfer: number;
+    studChamfer: number;
+    mouthChamfer: number;
+};

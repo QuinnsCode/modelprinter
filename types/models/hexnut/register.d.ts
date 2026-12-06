@@ -1,0 +1,80 @@
+import { type ModelRegistry } from "../../model-registry";
+export declare const model: import("../..").ModelRegistration<"hexnut", import("zod").ZodPipe<import("zod").ZodObject<{
+    iso4032: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    din934: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    asmeb1822: import("zod").ZodOptional<import("zod").ZodBoolean>;
+    metricSize: import("zod").ZodOptional<import("zod").ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+        M14: "M14";
+        M16: "M16";
+        M20: "M20";
+        "M1.6": "M1.6";
+        "M3.5": "M3.5";
+        M7: "M7";
+        M18: "M18";
+        M22: "M22";
+        M24: "M24";
+    }>>;
+    imperialSize: import("zod").ZodOptional<import("zod").ZodEnum<{
+        1: "1";
+        "#2": "#2";
+        "#4": "#4";
+        "#6": "#6";
+        "#8": "#8";
+        "#10": "#10";
+        "#12": "#12";
+        "1/4": "1/4";
+        "5/16": "5/16";
+        "3/8": "3/8";
+        "7/16": "7/16";
+        "1/2": "1/2";
+        "5/8": "5/8";
+        "3/4": "3/4";
+        "7/8": "7/8";
+    }>>;
+    threadPitch: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    rightHanded: import("zod").ZodDefault<import("zod").ZodLiteral<true>>;
+    threadClass: import("zod").ZodOptional<import("zod").ZodEnum<{
+        "6H": "6H";
+        "2B": "2B";
+    }>>;
+    showThreads: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    fn: import("zod").ZodLiteral<"hexnut">;
+}, import("zod/v4/core").$strict>, import("zod").ZodTransform<{
+    rightHanded: true;
+    showThreads: boolean;
+    fn: "hexnut";
+    iso4032?: boolean | undefined;
+    din934?: boolean | undefined;
+    asmeb1822?: boolean | undefined;
+    metricSize?: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12" | "M14" | "M16" | "M20" | "M1.6" | "M3.5" | "M7" | "M18" | "M22" | "M24" | undefined;
+    imperialSize?: "1" | "#2" | "#4" | "#6" | "#8" | "#10" | "#12" | "1/4" | "5/16" | "3/8" | "7/16" | "1/2" | "5/8" | "3/4" | "7/8" | undefined;
+    threadPitch?: number | undefined;
+    threadClass?: "6H" | "2B" | undefined;
+} & {
+    threadPitch: number;
+    threadClass: "6H" | "2B";
+    iso4032: boolean;
+    din934: boolean;
+    asmeb1822: boolean;
+}, {
+    rightHanded: true;
+    showThreads: boolean;
+    fn: "hexnut";
+    iso4032?: boolean | undefined;
+    din934?: boolean | undefined;
+    asmeb1822?: boolean | undefined;
+    metricSize?: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12" | "M14" | "M16" | "M20" | "M1.6" | "M3.5" | "M7" | "M18" | "M22" | "M24" | undefined;
+    imperialSize?: "1" | "#2" | "#4" | "#6" | "#8" | "#10" | "#12" | "1/4" | "5/16" | "3/8" | "7/16" | "1/2" | "5/8" | "3/4" | "7/8" | undefined;
+    threadPitch?: number | undefined;
+    threadClass?: "6H" | "2B" | undefined;
+}>>>;
+export declare function register(registry: ModelRegistry): void;

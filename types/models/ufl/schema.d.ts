@@ -1,0 +1,53 @@
+import { z } from "zod";
+export declare const uflModelPropsSchema: z.ZodObject<{
+    groundPitch: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    groundPadWidth: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    groundPadHeight: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    signalPadWidth: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    signalPadHeight: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    signalPadX: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+}, z.core.$strict>;
+export declare const uflModelDefinitionSchema: z.ZodObject<{
+    groundPitch: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    groundPadWidth: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    groundPadHeight: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    signalPadWidth: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    signalPadHeight: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    signalPadX: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    fn: z.ZodLiteral<"ufl">;
+}, z.core.$strict>;
+export type UflModelPropsInput = z.input<typeof uflModelPropsSchema>;
+export type UflModelProps = z.output<typeof uflModelPropsSchema>;
+export type UflModelDefinition = z.output<typeof uflModelDefinitionSchema>;
+/** Unmated SMT receptacle: +Z mating axis; ground terminals on +/-Y, RF on -X. */
+export declare function getUflDimensions(input?: UflModelPropsInput): {
+    bodyCenterX: number;
+    baseWidth: number;
+    baseLength: number;
+    baseHeight: number;
+    height: number;
+    shellOuterDiameter: number;
+    shellInnerDiameter: number;
+    dielectricHeight: number;
+    centerPinDiameter: number;
+    centerPinHeight: number;
+    terminalThickness: number;
+    groundTerminalWidth: number;
+    groundTerminalDepth: number;
+    groundTerminalX: number;
+    groundTerminalY: number;
+    signalTerminalWidth: number;
+    signalTerminalHeight: number;
+    signalTerminalX: number;
+    rearTabX: number;
+    rearTabWidth: number;
+    rearTabHeight: number;
+    bottomZ: number;
+    topZ: number;
+    groundPitch: number;
+    groundPadWidth: number;
+    groundPadHeight: number;
+    signalPadWidth: number;
+    signalPadHeight: number;
+    signalPadX: number;
+};

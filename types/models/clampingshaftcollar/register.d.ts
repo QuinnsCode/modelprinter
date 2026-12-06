@@ -1,0 +1,58 @@
+import { type ModelRegistry } from "../../model-registry";
+export declare const model: import("../..").ModelRegistration<"clampingshaftcollar", import("zod").ZodPipe<import("zod").ZodObject<{
+    boreDiameter: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    outerDiameter: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    width: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    screwZ: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    splitWidth: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    clampX: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    clearanceHoleDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    singleClamp: import("zod").ZodDefault<import("zod").ZodLiteral<true>>;
+    metricSize: import("zod").ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    threadPitch: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    leftHanded: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    threadClass: import("zod").ZodDefault<import("zod").ZodLiteral<"6H">>;
+    chamfer: import("zod").ZodDefault<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    fn: import("zod").ZodLiteral<"clampingshaftcollar">;
+}, import("zod/v4/core").$strict>, import("zod").ZodTransform<{
+    threadPitch: number;
+    screwZ: number;
+    clampX: number;
+    clearanceHoleDiameter: number;
+    boreDiameter: number;
+    outerDiameter: number;
+    width: number;
+    splitWidth: number;
+    singleClamp: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    fn: "clampingshaftcollar";
+}, {
+    boreDiameter: number;
+    outerDiameter: number;
+    width: number;
+    splitWidth: number;
+    singleClamp: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    fn: "clampingshaftcollar";
+    screwZ?: number | undefined;
+    clampX?: number | undefined;
+    clearanceHoleDiameter?: number | undefined;
+    threadPitch?: number | undefined;
+}>>>;
+export declare function register(registry: ModelRegistry): void;

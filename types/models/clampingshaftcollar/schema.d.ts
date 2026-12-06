@@ -1,0 +1,141 @@
+import { z } from "zod";
+export declare const clampingShaftCollarModelPropsSchema: z.ZodPipe<z.ZodObject<{
+    boreDiameter: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    outerDiameter: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    width: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    screwZ: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    splitWidth: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    clampX: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    clearanceHoleDiameter: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    singleClamp: z.ZodDefault<z.ZodLiteral<true>>;
+    metricSize: z.ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    threadPitch: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    leftHanded: z.ZodDefault<z.ZodBoolean>;
+    threadClass: z.ZodDefault<z.ZodLiteral<"6H">>;
+    chamfer: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+}, z.core.$strict>, z.ZodTransform<{
+    threadPitch: number;
+    screwZ: number;
+    clampX: number;
+    clearanceHoleDiameter: number;
+    boreDiameter: number;
+    outerDiameter: number;
+    width: number;
+    splitWidth: number;
+    singleClamp: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+}, {
+    boreDiameter: number;
+    outerDiameter: number;
+    width: number;
+    splitWidth: number;
+    singleClamp: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    screwZ?: number | undefined;
+    clampX?: number | undefined;
+    clearanceHoleDiameter?: number | undefined;
+    threadPitch?: number | undefined;
+}>>;
+export declare const clampingShaftCollarModelDefinitionSchema: z.ZodPipe<z.ZodObject<{
+    boreDiameter: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    outerDiameter: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    width: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    screwZ: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    splitWidth: z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>;
+    clampX: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    clearanceHoleDiameter: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    singleClamp: z.ZodDefault<z.ZodLiteral<true>>;
+    metricSize: z.ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    threadPitch: z.ZodOptional<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    leftHanded: z.ZodDefault<z.ZodBoolean>;
+    threadClass: z.ZodDefault<z.ZodLiteral<"6H">>;
+    chamfer: z.ZodDefault<z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodPipe<z.ZodString, z.ZodTransform<string, string>>]>, z.ZodPipe<z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>, z.ZodTransform<number, string | number>>>>;
+    fn: z.ZodLiteral<"clampingshaftcollar">;
+}, z.core.$strict>, z.ZodTransform<{
+    threadPitch: number;
+    screwZ: number;
+    clampX: number;
+    clearanceHoleDiameter: number;
+    boreDiameter: number;
+    outerDiameter: number;
+    width: number;
+    splitWidth: number;
+    singleClamp: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    fn: "clampingshaftcollar";
+}, {
+    boreDiameter: number;
+    outerDiameter: number;
+    width: number;
+    splitWidth: number;
+    singleClamp: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    fn: "clampingshaftcollar";
+    screwZ?: number | undefined;
+    clampX?: number | undefined;
+    clearanceHoleDiameter?: number | undefined;
+    threadPitch?: number | undefined;
+}>>;
+export type ClampingShaftCollarModelPropsInput = z.input<typeof clampingShaftCollarModelPropsSchema>;
+export type ClampingShaftCollarModelProps = z.output<typeof clampingShaftCollarModelPropsSchema>;
+export type ClampingShaftCollarModelDefinition = z.output<typeof clampingShaftCollarModelDefinitionSchema>;
+/** Tangential clearance and tapped cutter cylinders on opposite sides of the slit. */
+export declare function getClampingShaftCollarDimensions(input: ClampingShaftCollarModelPropsInput): {
+    threadDiameter: 2 | 4 | 6 | 3 | 8 | 5 | 10 | 12 | 2.5;
+    split: {
+        xMin: number;
+        xMax: number;
+        yMin: number;
+        yMax: number;
+        zMin: number;
+        zMax: number;
+    };
+    clearanceHole: {
+        start: readonly [number, number, number];
+        direction: readonly [0, 1, 0];
+        diameter: number;
+        depth: number;
+    };
+    threadedHole: {
+        start: readonly [number, number, number];
+        direction: readonly [0, 1, 0];
+        diameter: 2 | 4 | 6 | 3 | 8 | 5 | 10 | 12 | 2.5;
+        depth: number;
+        threadPitch: number;
+        leftHanded: boolean;
+        threadGender: "female";
+        threadClass: "6H";
+    };
+};

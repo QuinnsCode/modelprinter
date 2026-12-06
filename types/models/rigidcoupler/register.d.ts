@@ -1,0 +1,58 @@
+import { type ModelRegistry } from "../../model-registry";
+export declare const model: import("../..").ModelRegistration<"rigidcoupler", import("zod").ZodPipe<import("zod").ZodObject<{
+    boreDiameter: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    outerDiameter: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    boreBDiameter: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    length: import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>;
+    screwCount: import("zod").ZodDefault<import("zod").ZodLiteral<4>>;
+    screwEndOffset: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    screwAngle: import("zod").ZodDefault<import("zod").ZodNumber>;
+    setScrew: import("zod").ZodDefault<import("zod").ZodLiteral<true>>;
+    metricSize: import("zod").ZodEnum<{
+        M3: "M3";
+        M4: "M4";
+        M5: "M5";
+        M6: "M6";
+        M2: "M2";
+        "M2.5": "M2.5";
+        M8: "M8";
+        M10: "M10";
+        M12: "M12";
+    }>;
+    threadPitch: import("zod").ZodOptional<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    leftHanded: import("zod").ZodDefault<import("zod").ZodBoolean>;
+    threadClass: import("zod").ZodDefault<import("zod").ZodLiteral<"6H">>;
+    chamfer: import("zod").ZodDefault<import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodPipe<import("zod").ZodString, import("zod").ZodTransform<string, string>>]>, import("zod").ZodPipe<import("zod").ZodUnion<readonly [import("zod").ZodNumber, import("zod").ZodString]>, import("zod").ZodTransform<number, string | number>>>>;
+    fn: import("zod").ZodLiteral<"rigidcoupler">;
+}, import("zod/v4/core").$strict>, import("zod").ZodTransform<{
+    threadPitch: number;
+    boreBDiameter: number;
+    screwEndOffset: number;
+    screwAngle: number;
+    boreDiameter: number;
+    outerDiameter: number;
+    length: number;
+    screwCount: 4;
+    setScrew: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    fn: "rigidcoupler";
+}, {
+    boreDiameter: number;
+    outerDiameter: number;
+    length: number;
+    screwCount: 4;
+    screwAngle: number;
+    setScrew: true;
+    metricSize: "M3" | "M4" | "M5" | "M6" | "M2" | "M2.5" | "M8" | "M10" | "M12";
+    leftHanded: boolean;
+    threadClass: "6H";
+    chamfer: number;
+    fn: "rigidcoupler";
+    boreBDiameter?: number | undefined;
+    screwEndOffset?: number | undefined;
+    threadPitch?: number | undefined;
+}>>>;
+export declare function register(registry: ModelRegistry): void;
