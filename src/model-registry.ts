@@ -66,9 +66,8 @@ type LiteralModelName<Name extends string> = [Name] extends [""]
 
 export type ModelRegistration<
   Name extends string = string,
-  Schema extends z.ZodType<{ fn: Name }, z.ZodTypeDef, unknown> = z.ZodType<
+  Schema extends z.ZodType<{ fn: Name }, unknown> = z.ZodType<
     { fn: Name },
-    z.ZodTypeDef,
     unknown
   >,
 > = {
@@ -83,7 +82,7 @@ export type ModelRegistration<
 /** Preserve the literal name and schema output without widening either. */
 export function defineModel<
   const Name extends string,
-  Schema extends z.ZodType<{ fn: NoInfer<Name> }, z.ZodTypeDef, unknown>,
+  Schema extends z.ZodType<{ fn: NoInfer<Name> }, unknown>,
 >(
   model: ModelRegistration<Name, Schema> & {
     readonly name: LiteralModelName<NoInfer<Name>>
@@ -98,7 +97,7 @@ export class ModelRegistry {
 
   register<
     const Name extends string,
-    Schema extends z.ZodType<{ fn: NoInfer<Name> }, z.ZodTypeDef, unknown>,
+    Schema extends z.ZodType<{ fn: NoInfer<Name> }, unknown>,
   >(
     model: ModelRegistration<Name, Schema> & {
       readonly name: LiteralModelName<NoInfer<Name>>

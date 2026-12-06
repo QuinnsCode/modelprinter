@@ -5,7 +5,7 @@ import {
 } from "./spur-gear-schema"
 
 const shape = {
-  ...spurGearModelPropsSchema.innerType().shape,
+  ...spurGearModelPropsSchema.shape,
   /** Unsigned pitch-cylinder helix angle to +Z, in degrees. */
   helixAngle: z.number().finite().min(0).lt(90).default(20),
   /** Right-hand teeth advance counterclockwise as Z increases. */
@@ -48,7 +48,7 @@ function validate(
   const { fn, helixAngle, leftHanded, segmentsPerTurn, ...spur } = props
   const result = spurGearModelPropsSchema.safeParse(spur)
   if (!result.success) {
-    for (const issue of result.error.issues) context.addIssue(issue)
+    for (const issue of result.error.issues) context.addIssue({ ...issue })
     return
   }
   if (
